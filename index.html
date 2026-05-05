@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Электронды оқулық</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">C</div>
+      <div>
+        <p class="eyebrow">Электронды оқулық</p>
+        <h1>Көміртек химиясын проблемалық оқыту</h1>
+      </div>
+    </div>
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-title">1-модуль</div>
+      <h2>Көміртек химиясы</h2>
+      <p>10 апталық оқу материалы</p>
+
+      <nav class="week-list" id="weekList"></nav>
+    </aside>
+
+    <section class="content">
+      <section class="hero">
+        <div class="hero-text">
+          <span class="badge">Білім беруді цифрландыру жағдайында</span>
+          <h2>Көміртек химиясын проблемалық оқытуға арналған электронды оқулық</h2>
+          <p>
+            Бұл демо-нұсқа 1 модульден және 10 апталық тапсырмалардан тұрады. Әр аптада лаборатория методикасы, виртуалды лаборатория және тапсырма берілген.
+          </p>
+          <div class="hero-actions">
+            <button class="primary-btn" id="startBtn">Оқуды бастау</button>
+            <button class="secondary-btn" id="printBtn">PDF / Басып шығару</button>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="circle"></div>
+          <h3>Модуль құрылымы</h3>
+          <ul>
+            <li>10 апта</li>
+            <li>Лаборатория методикасы</li>
+            <li>Виртуалды лаборатория</li>
+            <li>Тапсырма және өзіндік жұмыс</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="info-grid">
+        <article class="info-card">
+          <h3>Мақсаты</h3>
+          <p>Оқушыларға көміртек және оның қосылыстары туралы білімді проблемалық оқыту әдісі арқылы меңгерту.</p>
+        </article>
+        <article class="info-card">
+          <h3>Нәтиже</h3>
+          <p>Оқушы теорияны талдайды, виртуалды тәжірибе жасайды және тапсырма арқылы білімін бекітеді.</p>
+        </article>
+        <article class="info-card">
+          <h3>Формат</h3>
+          <p>Барлық оқу материалы бір бетте орналасқан. Vercel-ге жүктеуге дайын статикалық сайт.</p>
+        </article>
+      </section>
+
+      <section class="module-panel">
+        <div class="section-heading">
+          <span>1-модуль</span>
+          <h2>Апталық оқу жоспары</h2>
+        </div>
+        <div class="weeks" id="weeksContainer"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Электронды оқулық. Демо жоба.</p>
+    <p>HTML + CSS + JavaScript | Vercel ready</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
